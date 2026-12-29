@@ -1,45 +1,42 @@
 <h1 align="center">Ren</h1>
 
 <p align="center">
-  Currently building <a href="https://github.com/v7ren/solinear"><b>Solinear</b></a>.<br/>
-  I build tools for people who work with AI coding agents.<br/>
+  Currently building <a href="https://github.com/v7ren/solinear"><b>Solinear</b></a>, a free, open source remote desktop that is fast enough for games.<br/>
   Founder of <a href="https://github.com/Potato-dev-inc/puppet-master"><b>Puppet Master</b></a>. Background in security and networking.
 </p>
 
 <p align="center">
-  <a href="https://github.com/v7ren"><img src="https://skillicons.dev/icons?i=github" width="25px" /></a>
-  <a href="https://discordapp.com/users/957578507649683457"><img src="https://skillicons.dev/icons?i=discord" width="25px" /></a>
-  <a href="https://instagram.com/v7r.envy"><img src="https://skillicons.dev/icons?i=instagram" width="25px" /></a>
+  <a href="https://github.com/v7ren"><img src="https://skillicons.dev/icons?i=github" width="25px" alt="GitHub" /></a>
+  <a href="https://discordapp.com/users/957578507649683457"><img src="https://skillicons.dev/icons?i=discord" width="25px" alt="Discord" /></a>
+  <a href="https://instagram.com/v7r.envy"><img src="https://skillicons.dev/icons?i=instagram" width="25px" alt="Instagram" /></a>
 </p>
 
 ---
 
-## Now: Puppet Master
+## Now: Solinear
 
-**[Puppet Master](https://github.com/Potato-dev-inc/puppet-master)** is a desktop cockpit for AI coding agents. You run Claude Code, Codex, OpenCode and other agents side by side, in one window, and stay in control from your PC or your phone.
+<p align="center">
+  <a href="https://github.com/v7ren/solinear"><img src="https://raw.githubusercontent.com/v7ren/solinear/main/docs/images/devices.png" width="680" alt="Solinear's device list, with a Play button on each computer" /></a>
+</p>
 
-- **Many agents, one place.** Every agent gets its own pane, chat view and history.
-- **You approve what matters.** Permission and trust questions come to you as cards. The app never answers them for you.
-- **Safe by default.** Work runs in separate copies of your project, with undo, and secrets are masked before anything leaves your PC.
-- **Keep going.** When one agent hits its usage limit, hand the work to another agent with a short brief.
-- **Night Shift.** Queue tasks before bed. In the morning, keep what passed and throw away the rest.
-- **Point and Fix.** Point at a broken part of your web app and tell an agent what to change.
-- **Your phone.** See your agents, answer their questions, and get a note when a run is done.
+**[Solinear](https://github.com/v7ren/solinear)** lets you use your own computers from anywhere. Install it, sign in once, and every computer on your account shows up with a **Play** button.
 
-Built with Rust, Tauri, React and TypeScript.
+- **Made for games.** High frame rates and low delay, with a gaming mode for 3D games.
+- **Nothing to configure.** No port forwarding, no pairing PINs, no subscription.
+- **Private.** No servers of ours and no tracking. Your devices connect over your own Tailscale network.
+- **Windows, Mac and Android.** Stream a PC from a Mac, a Mac from a PC, or either one to your phone. There is also a community [iPhone and iPad app](https://github.com/WindyCityJess/iOS-Solinear) by [WindyCityJess](https://github.com/WindyCityJess).
+- **Share it.** Invite a friend as a guest, and choose what they can do and for how long.
+- **Works with AI agents.** If you turn it on, an agent such as Claude can see and use your other computers.
+
+Built with Rust, Tauri, Go and Java, on top of Moonlight, Sunshine/Apollo and Tailscale.
+
+**[Download](https://github.com/v7ren/solinear/releases/latest)** · [Website](https://www.solinear.stream) · [Report a problem](https://github.com/v7ren/solinear/issues)
 
 ---
 
-## GitHub stats
+## Also: Puppet Master
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=v7ren&show_icons=true&rank_icon=github&count_private=true&include_all_commits=false&hide_border=true&theme=transparent&title_color=58a6ff&icon_color=58a6ff&text_color=9da7b3" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=v7ren&layout=compact&langs_count=8&hide_border=true&theme=transparent&title_color=58a6ff&text_color=9da7b3" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=v7ren&hide_border=true&theme=transparent&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=9da7b3&dates=9da7b3&currStreakNum=9da7b3&sideNums=9da7b3" />
-</p>
+**[Puppet Master](https://github.com/Potato-dev-inc/puppet-master)** is a desktop app for running AI coding agents. Claude Code, Codex, OpenCode and others work side by side in one window, and you stay in control from your PC or your phone. Built with Rust, Tauri, React and TypeScript.
 
 ---
 
@@ -47,22 +44,27 @@ Built with Rust, Tauri, React and TypeScript.
 
 | Project | What it is | Stack |
 |---|---|---|
-| [SentinAI](https://github.com/v7ren/SentinAI-Public) | AI-assisted secure code review: finds risky spots, follows them across files, and suggests fixes | Python, LLM APIs |
-| [one-file-agent](https://github.com/v7ren/one-file-agent) | A small AI agent that fits in one file | Python |
-| [Simple-Ai-agent](https://github.com/v7ren/Simple-Ai-agent) | A lightweight base for tool-using AI agents | Python |
-| [opencode-mobile-ide](https://github.com/v7ren/opencode-mobile-ide) | A fork of OpenCode for editing and agentic coding on a phone | TypeScript |
-| [ecpay-super-easy-sdk](https://github.com/v7ren/ecpay-super-easy-sdk) | A simple SDK for ECPay payments | Python |
-| [logeral](https://github.com/v7ren/logeral-server) | A login and auth service: [server](https://github.com/v7ren/logeral-server) and [client](https://github.com/v7ren/logeral-client) | TypeScript |
+| [siphon](https://github.com/v7ren/siphon) | A small memory saver for Windows 11 that lives in the system tray | C |
+| [acp-lab](https://github.com/v7ren/acp-lab) | Turns any coding agent command into an ACP (Agent Client Protocol) server | Python |
+| [logeral](https://github.com/v7ren/logeral-server) | A login service you host yourself: [server](https://github.com/v7ren/logeral-server) and [client](https://github.com/v7ren/logeral-client) | Python, TypeScript |
+| [Demonian](https://github.com/v7ren/Demonian) | Copies a website and exports it as a Next.js or WordPress theme | TypeScript |
+| [SentinAI](https://github.com/v7ren/SentinAI-Public) | A security scanner that uses AI to find risky code | Python |
+| [one-file-agent](https://github.com/v7ren/one-file-agent) | An AI agent that fits in one file | Python |
+| [ecpay-super-easy-sdk](https://github.com/v7ren/ecpay-super-easy-sdk) | A one-file SDK for ECPay payments | Python |
 
 ---
 
 ## What I work with
 
 <p>
-  <img src="https://skillicons.dev/icons?i=rust,tauri,ts,react,nextjs,nodejs,python,flask,kotlin,git" />
+  <img src="https://skillicons.dev/icons?i=rust,tauri,go,kotlin,ts,react,nextjs,python,flask,git" alt="Rust, Tauri, Go, Kotlin, TypeScript, React, Next.js, Python, Flask, Git" />
 </p>
 
-- **AI agents:** multi-agent orchestration, LLM APIs, structured output, tool use
-- **Desktop and mobile:** Rust and Tauri, React, PWAs, Kotlin
-- **Security:** secure code review, API discovery, threat-aware design
-- **Networking:** reverse proxies, client-server systems, relays
+- **Desktop and mobile:** Rust and Tauri, React, Kotlin
+- **Networking:** private networks, streaming, reverse proxies
+- **AI agents:** running many agents together, MCP and ACP, tool use
+- **Security:** code review, API discovery
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=v7ren&hide_border=true&theme=transparent&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=9da7b3&dates=9da7b3&currStreakNum=9da7b3&sideNums=9da7b3" alt="GitHub contribution streak" />
+</p>
