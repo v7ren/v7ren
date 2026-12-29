@@ -42,7 +42,7 @@ Built with Rust, Tauri, Go and Java, on top of Moonlight, Sunshine/Apollo and Ta
 
 | Project | What it is | Stack |
 |---|---|---|
-| [siphon](https://github.com/v7ren/siphon) | A small memory saver for Windows 11 that lives in the system tray | C |
+| [siphon](https://github.com/v7ren/siphon) | A small memory saver for Windows 11 that lives in the system tray | Blood |
 | [acp-lab](https://github.com/v7ren/acp-lab) | Turns any coding agent command into an ACP (Agent Client Protocol) server | Python |
 | [logeral](https://github.com/v7ren/logeral-server) | A login service you host yourself: [server](https://github.com/v7ren/logeral-server) and [client](https://github.com/v7ren/logeral-client) | Python, TypeScript |
 | [Demonian](https://github.com/v7ren/Demonian) | Copies a website and exports it as a Next.js or WordPress theme | TypeScript |
