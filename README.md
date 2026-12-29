@@ -2,7 +2,7 @@
 
 <p align="center">
   Currently building <a href="https://github.com/v7ren/solinear"><b>Solinear</b></a>, a free, open source remote desktop that is fast enough for games.<br/>
-  Founder of <a href="https://github.com/Potato-dev-inc/puppet-master"><b>Puppet Master</b></a>. Background in security and networking.
+  Founder of <a href="https://github.com/Potato-dev-inc/potato-workspace"><b>Potato Workspace</b></a>. Background in security and networking.
 </p>
 
 <p align="center">
@@ -14,10 +14,6 @@
 ---
 
 ## Now: Solinear
-
-<p align="center">
-  <a href="https://github.com/v7ren/solinear"><img src="https://raw.githubusercontent.com/v7ren/solinear/main/docs/images/devices.png" width="680" alt="Solinear's device list, with a Play button on each computer" /></a>
-</p>
 
 **[Solinear](https://github.com/v7ren/solinear)** lets you use your own computers from anywhere. Install it, sign in once, and every computer on your account shows up with a **Play** button.
 
@@ -34,9 +30,11 @@ Built with Rust, Tauri, Go and Java, on top of Moonlight, Sunshine/Apollo and Ta
 
 ---
 
-## Also: Puppet Master
+## Also: Potato Workspace
 
-**[Puppet Master](https://github.com/Potato-dev-inc/puppet-master)** is a desktop app for running AI coding agents. Claude Code, Codex, OpenCode and others work side by side in one window, and you stay in control from your PC or your phone. Built with Rust, Tauri, React and TypeScript.
+**[Potato Workspace](https://github.com/Potato-dev-inc/potato-workspace)** is a Windows desktop app that runs your AI coding agents side by side. Claude Code, Codex, Cursor, OpenCode and others work in one window, one agent can hand work to another, and you can follow along from your phone. Built with Rust, Tauri, React and TypeScript.
+
+**[Download the beta](https://github.com/Potato-dev-inc/potato-workspace/releases)**
 
 ---
 
