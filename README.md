@@ -1,6 +1,7 @@
 <h1 align="center">Ren</h1>
 
 <p align="center">
+  Currently building <a href="https://github.com/v7ren/solinear"><b>Solinear</b></a>.<br/>
   I build tools for people who work with AI coding agents.<br/>
   Founder of <a href="https://github.com/Potato-dev-inc/puppet-master"><b>Puppet Master</b></a>. Background in security and networking.
 </p>
